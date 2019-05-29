@@ -1,1 +1,1 @@
-![Xenious](http://xenious.net/static/imgs/Logo.png)
+![Xenious](http://xenious.net/static/imgs/logo.png)
