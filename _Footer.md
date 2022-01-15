@@ -1,1 +1,3 @@
-![Xenious](http://xenious.net/static/imgs/logo.png)
+![Xenious](http://static.xenious.net/logo.png)
+
+Welcome to the Xenious Wiki.
